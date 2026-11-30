@@ -1,13 +1,13 @@
 module github.com/iambenzo/grot-weaver
 
-go 1.26.5
+go 1.27.3
 
 toolchain go1.27.4
 
 require (
-	github.com/grafana/grafana-plugin-sdk-go v0.302.0
+	github.com/grafana/grafana-plugin-sdk-go v0.303.0
 	github.com/prometheus/otlptranslator v1.0.0
-	go.yaml.in/yaml/v3 v3.0.5
+	go.yaml.in/yaml/v3 v3.0.6
 )
 
 require (
