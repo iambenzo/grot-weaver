@@ -103,8 +103,8 @@ describe('ScanStatus', () => {
     expect(scanSummary({ progress: [prom], partial: false, savedAtMs: Date.now(), scanning: true })).toContain(
       'A fresh scan is running, 1 of 1 datasources so far'
     );
-    expect(scanSummary({ progress: [prom], partial: false, savedAtMs: Date.now(), scanning: false })).toBe(
-      'Showing your saved scan from a few seconds ago.'
+    expect(scanSummary({ progress: [prom], partial: false, savedAtMs: Date.now() - 30_000, scanning: false })).toBe(
+      'Showing your saved scan from 30 seconds ago.'
     );
   });
 
